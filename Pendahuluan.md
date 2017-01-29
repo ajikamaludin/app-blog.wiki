@@ -1,0 +1,1 @@
+app-blog , aplikasi mini blog yang sedang dikembangkan untuk pembelajaran tentang php crud dasar dengan ajax 
